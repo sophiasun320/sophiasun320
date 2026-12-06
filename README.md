@@ -8,14 +8,9 @@ My work focuses on eliminating repetitive, error-prone manual steps in Hong Kong
 
 ### End-to-End Geotechnical Automation Workflow
 
-```mermaid
-flowchart LR
-    A["GI Borehole Logs<br/>(PDF / Tables)"] --> B["Rockhead Extraction<br/>(In Progress)"]
-    B --> C["Rockhead Contour<br/>Kriging · DXF · Surfer .grd"]
-    D["CAD Cross-Sections<br/>(.dwg + Active UCS)"] --> E["DWG to PLAXIS 2D<br/>Cleaned & Verified Geometry"]
-    E --> F["PLAXIS 2D Analysis"]
-    F --> G["PLAXIS Batch Plotter<br/>10-Category Native PDF Reports"]
-```
+<p align="center">
+  <img src="assets/workflow.svg" alt="End-to-End Geotechnical Automation Workflow" width="100%" />
+</p>
 
 ---
 

@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 282" width="920" height="282" role="img" aria-label="End-to-End Geotechnical Automation Workflow">
+  <defs>
+    <marker id="arrow-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#0d9488"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#2563eb"/>
+    </marker>
+    <filter id="card-shadow" x="-4%" y="-8%" width="108%" height="120%">
+      <feDropShadow dx="0" dy="1" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.05"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Card (works cleanly in both GitHub Light and Dark modes) -->
+  <rect x="1" y="1" width="918" height="280" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5"/>
+
+  <!-- TRACK 1: GI & ROCKHEAD -->
+  <text x="28" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.9" fill="#0f766e">
+    GROUND INVESTIGATION &amp; ROCKHEAD SURFACE
+  </text>
+
+  <!-- Box 1: GI Borehole Logs -->
+  <g filter="url(#card-shadow)">
+    <rect x="28" y="48" width="234" height="68" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="145" y="77" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">
+      GI Borehole Logs
+    </text>
+    <text x="145" y="99" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">
+      Vector &amp; Scanned PDF / Tables
+    </text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <line x1="262" y1="82" x2="306" y2="82" stroke="#0d9488" stroke-width="2" marker-end="url(#arrow-teal)"/>
+
+  <!-- Box 2: Rockhead Extraction (In Progress) -->
+  <g filter="url(#card-shadow)">
+    <rect x="312" y="48" width="260" height="68" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="442" y="77" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#334155">
+      Rockhead Extraction
+    </text>
+    <text x="442" y="99" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#64748b">
+      HK Cat. 1(c) Audit · In Progress
+    </text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <line x1="572" y1="82" x2="616" y2="82" stroke="#0d9488" stroke-width="2" marker-end="url(#arrow-teal)"/>
+
+  <!-- Box 3: Rockhead Contour -->
+  <g filter="url(#card-shadow)">
+    <rect x="622" y="48" width="270" height="68" rx="10" fill="#f0fdfa" stroke="#0d9488" stroke-width="2"/>
+    <text x="757" y="77" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">
+      Rockhead Contour
+    </text>
+    <text x="757" y="99" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#115e59">
+      Linear Kriging · R12 DXF · Surfer .grd
+    </text>
+  </g>
+
+  <!-- Divider -->
+  <line x1="28" y1="140" x2="892" y2="140" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- TRACK 2: CAD & PLAXIS 2D -->
+  <text x="28" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="0.9" fill="#1d4ed8">
+    CAD MODELING &amp; PLAXIS 2D AUTOMATION
+  </text>
+
+  <!-- Box 4: CAD Cross-Sections -->
+  <g filter="url(#card-shadow)">
+    <rect x="28" y="182" width="178" height="72" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="117" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">
+      CAD Sections
+    </text>
+    <text x="117" y="235" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">
+      .dwg + Active UCS
+    </text>
+  </g>
+
+  <!-- Arrow 3 -->
+  <line x1="206" y1="218" x2="236" y2="218" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
+
+  <!-- Box 5: DWG to PLAXIS 2D -->
+  <g filter="url(#card-shadow)">
+    <rect x="242" y="182" width="212" height="72" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="348" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">
+      DWG to PLAXIS 2D
+    </text>
+    <text x="348" y="235" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1e3a8a">
+      Cleaned &amp; Verified Geometry
+    </text>
+  </g>
+
+  <!-- Arrow 4 -->
+  <line x1="454" y1="218" x2="484" y2="218" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
+
+  <!-- Box 6: PLAXIS 2D Analysis -->
+  <g filter="url(#card-shadow)">
+    <rect x="490" y="182" width="150" height="72" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+    <text x="565" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#0f172a">
+      PLAXIS 2D
+    </text>
+    <text x="565" y="235" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#475569">
+      FEA Calculation
+    </text>
+  </g>
+
+  <!-- Arrow 5 -->
+  <line x1="640" y1="218" x2="670" y2="218" stroke="#2563eb" stroke-width="2" marker-end="url(#arrow-blue)"/>
+
+  <!-- Box 7: PLAXIS Batch Plotter -->
+  <g filter="url(#card-shadow)">
+    <rect x="676" y="182" width="216" height="72" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+    <text x="784" y="213" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f172a">
+      PLAXIS Batch Plotter
+    </text>
+    <text x="784" y="235" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1e3a8a">
+      10-Category Native PDFs
+    </text>
+  </g>
+</svg>
